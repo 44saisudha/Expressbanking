@@ -1,0 +1,28 @@
+{
+  "name": "playwright-interview-prep",
+  "version": "1.0.0",
+  "description": "Comprehensive Playwright scripts for interview preparation",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "install:browsers": "npx playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "interview",
+    "preparation",
+    "e2e"
+  ],
+  "author": "Interview Prep",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "dependencies": {}
+}
